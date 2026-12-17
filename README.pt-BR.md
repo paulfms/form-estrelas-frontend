@@ -1,6 +1,6 @@
 # Estrelas do Amanhã
 
-[English](./README.md) · **Português** · [Demonstração](https://paulfms.github.io/projeto-form-estrelas-frontend/)
+[English](./README.md) · **Português** · [Demonstração](https://paulfms.github.io/form-estrelas-frontend/)
 
 ## Sobre
 
@@ -21,7 +21,7 @@ Formulário de matrícula escolar que reúne os dados da criança, o endereço, 
 | [`index.html`](./index.html) | Fieldsets e rótulos HTML agrupam as perguntas. Campos obrigatórios e de e-mail usam a validação nativa do navegador. |
 | [`styles`](./styles) | As folhas de estilo definem o layout do formulário e os estados dos campos e controles de seleção. |
 
-[Notas e agradecimentos originais do projeto](https://github.com/paulfms/projeto-form-estrelas-frontend/blob/2a1bebd8a7a0b384456d0fd10f567b9e51945a7f/README.md)
+[Notas e agradecimentos originais do projeto](https://github.com/paulfms/form-estrelas-frontend/blob/2a1bebd8a7a0b384456d0fd10f567b9e51945a7f/README.md)
 
 ## Como testar localmente
 

@@ -1,6 +1,6 @@
 # Estrelas do Amanhã
 
-**English** · [Português](./README.pt-BR.md) · [Live demo](https://paulfms.github.io/projeto-form-estrelas-frontend/)
+**English** · [Português](./README.pt-BR.md) · [Live demo](https://paulfms.github.io/form-estrelas-frontend/)
 
 ## About
 
@@ -21,7 +21,7 @@ A school enrollment form groups the information a guardian needs to provide abou
 | [`index.html`](./index.html) | HTML fieldsets and labels group the questions. Email and required fields use native browser validation. |
 | [`styles`](./styles) | Stylesheets define the form layout and input states, including selection controls. |
 
-[Original project notes and acknowledgments](https://github.com/paulfms/projeto-form-estrelas-frontend/blob/2a1bebd8a7a0b384456d0fd10f567b9e51945a7f/README.md)
+[Original project notes and acknowledgments](https://github.com/paulfms/form-estrelas-frontend/blob/2a1bebd8a7a0b384456d0fd10f567b9e51945a7f/README.md)
 
 ## How to test locally
 
